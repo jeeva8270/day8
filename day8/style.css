@@ -1,0 +1,47 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+/* Task 2 */
+#flex-container {
+    display: flex;
+    height: 300px;
+    border: 2px solid black;
+
+    /* Task 4 */
+    justify-content: space-between;
+
+    /* Task 5 */
+    align-items: center;
+
+    /* Task 7 */
+    flex-direction: column;
+}
+
+/* Task 3 */
+.box {
+    width: 80px;
+    height: 80px;
+    background-color: lightblue;
+    margin: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+/* Task 8 */
+#box2 {
+    order: -1;
+}
+
+/* Task 9 */
+#box3 {
+    flex-grow: 1;
+}
+
+/* Task 10 */
+#box3 {
+    align-self: flex-start;
+}
